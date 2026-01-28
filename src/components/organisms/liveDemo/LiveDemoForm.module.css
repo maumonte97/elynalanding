@@ -1,0 +1,188 @@
+/* Mobile */
+.formContainer {
+  max-width: 370px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 1.2rem 1rem;
+}
+
+.agentHeader {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  margin-bottom: 1.3rem;
+  justify-content: center;
+}
+
+.agentAvatar {
+  width: 90px;
+  height: 90px;
+  min-width: 90px;
+  border-radius: 50%;
+  background-color: rgba(139, 90, 43, 0.6);
+  background-image: radial-gradient(
+    circle,
+    rgba(200, 150, 100, 0.8) 0%,
+    rgba(100, 70, 50, 0.6) 100%
+  );
+  flex-shrink: 0;
+  position: relative;
+  top: -10px;
+}
+
+.agentImage {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+}
+
+.agentInfo {
+  text-align: left;
+  flex: 1;
+}
+
+.agentName {
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0 0 0.25rem;
+}
+
+.agentRole {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  margin: 0 0 0.5rem;
+}
+
+.agentLanguage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.flagIcon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.languageText {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.7rem;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 22px;
+  padding: 0 28px;
+}
+
+.input {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 161, 51, 1);
+  background-color: rgba(80, 80, 80, 0.7);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.875rem;
+  outline: none;
+  font-family: Helvetica, Arial, sans-serif;
+  height: 28px;
+  max-height: 28px;
+}
+
+.phoneInput {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: rgba(80, 80, 80, 0.7);
+  height: 28px;
+  max-height: 28px;
+  border: 1px solid rgba(255, 161, 51, 1);
+}
+
+.phoneField {
+  border: none;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.875rem;
+  outline: none;
+  font-family: Helvetica, Arial, sans-serif;
+  flex: 1;
+  height: 100%;
+}
+
+.note {
+  font-size: 9.5px;
+  font-family: 'Aeonik', Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 112%;
+  letter-spacing: 0;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 0.7rem;
+  text-align: center;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .formContainer {
+    max-width: 100%;
+
+    padding: 0;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .agentHeader {
+    align-items: flex-start;
+    margin-bottom: 100px;
+    justify-content: center;
+  }
+
+  .agentAvatar {
+    width: 150px;
+    height: 150px;
+    min-width: 150px;
+    top: 32px;
+    left: -30px;
+  }
+
+  .agentInfo {
+    padding-top: 80px;
+  }
+
+  .inputs {
+    gap: 49px;
+    padding: 0 0;
+    margin-bottom: 52px;
+  }
+
+  .input {
+    height: 56px;
+    max-height: 56px;
+  }
+
+  .phoneInput {
+    height: 56px;
+    max-height: 56px;
+  }
+
+  .note {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 1);
+    margin: 0 0 16px 0;
+  }
+}

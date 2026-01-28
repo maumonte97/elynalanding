@@ -1,0 +1,16 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-32.2036" y="-32.2036" width="91.8399" height="91.8398"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(16.1px);clip-path:url(#bgblur_0_72_1668_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="32.2036">
+<circle cx="13.7163" cy="13.7163" r="13.7163" fill="url(#paint0_linear_72_1668)" fill-opacity="0.5"/>
+<circle cx="13.7163" cy="13.7163" r="13.7163" stroke="url(#paint1_linear_72_1668)"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_72_1668_clip_path" transform="translate(32.2036 32.2036)"><circle cx="13.7163" cy="13.7163" r="13.7163"/>
+</clipPath><linearGradient id="paint0_linear_72_1668" x1="13.7956" y1="-3.48855" x2="20.2177" y2="16.6499" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFB989"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear_72_1668" x1="5.54997" y1="5.07425" x2="19.9006" y2="29.2562" gradientUnits="userSpaceOnUse">
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

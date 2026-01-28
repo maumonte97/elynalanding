@@ -1,0 +1,34 @@
+/* Mobile */
+.header {
+  background-color: rgba(254, 104, 9, 1);
+  width: 124px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 0.25rem;
+}
+
+.label {
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .header {
+    width: 235px;
+    max-height: 235px;
+    height: 139px;
+    margin-left: 180px;
+    margin-bottom: 0.25rem;
+    position: relative;
+  }
+  .label {
+    font-size: 2rem;
+  }
+}

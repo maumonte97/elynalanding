@@ -1,0 +1,128 @@
+/* Mobile-first approach */
+
+.section {
+  width: 100%;
+  padding: 0 2rem 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(255, 161, 51, 1) 0%, rgba(255, 255, 255, 1) 100%);
+  position: relative;
+  min-height: 600px;
+  margin-top: -4rem;
+}
+
+.card {
+  background-color: #000000;
+  border-radius: 32px;
+  width: 100%;
+  max-width: 500px;
+  height: 459px;
+  overflow: visible;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  overflow: hidden;
+  border-radius: 32px;
+}
+
+.right {
+  display: none;
+  overflow: hidden;
+  border-radius: 32px;
+}
+
+.mobileNav {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  bottom: 20;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+}
+
+.mobileNavForm {
+  /* Mantiene la misma posición que .mobileNav */
+}
+
+/* Mobile carousel behavior */
+.leftVisible {
+  display: flex;
+}
+
+.leftHidden {
+  display: none;
+}
+
+.rightVisible {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  padding: 2rem;
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+}
+
+.rightHidden {
+  display: none;
+}
+
+/* Desktop >= 1024px */
+@media (min-width: 1024px) {
+  .card {
+    max-width: 1200px;
+    height: 770px;
+    max-height: 770px;
+    height: 770px;
+    flex-direction: row;
+    overflow: visible;
+  }
+
+  .left {
+    width: 650px;
+    overflow: hidden;
+  }
+
+  .right {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: -50px;
+    right: 94px;
+    width: 550px;
+    height: auto;
+    min-height: 780px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 32px;
+    margin-left: 149px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 3px solid rgba(255, 161, 51, 1);
+    padding: 40px 50px;
+  }
+
+
+  /* Desktop always shows both panels */
+  .leftVisible,
+  .leftHidden {
+    display: flex;
+  }
+
+  .rightVisible,
+  .rightHidden {
+    display: flex;
+  }
+}

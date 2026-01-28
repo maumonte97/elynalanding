@@ -1,0 +1,210 @@
+/* Mobile-first approach - EXACT values from inline styles */
+
+.section {
+  width: 100%;
+  padding: 4rem 0 8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  position: relative;
+}
+
+/* Mobile/Desktop visibility toggles */
+.mobileOnly {
+  display: block;
+  width: 100%;
+}
+
+.desktopOnly {
+  display: none;
+}
+
+.title {
+  font-family: Aeonik, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  padding: 0 1.125rem;
+  font-size: 32px;
+  line-height: 110%;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: rgba(255, 161, 51, 1);
+  max-width: 600px;
+}
+
+.carouselContainer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 469 / 256;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: 0;
+  margin-right: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
+  position: relative;
+  z-index: 2;
+  left: 3rem;
+  top: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 1.25rem 2rem;
+  border-radius: 20px;
+  max-width: 213px;
+  max-height: 153px;
+  flex: 0 1 auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.cardTitle {
+  font-family: Aeonik, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(12px, 3vw, 14px);
+  line-height: 110%;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.cardDescription {
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  font-size: clamp(9px, 2.5vw, 11px);
+  line-height: 115%;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.navigationWrapper {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  bottom: -70px;
+  left: -30px;
+  margin-left: auto;
+}
+
+/* Desktop >= 1024px */
+@media (min-width: 1024px) {
+  .mobileOnly {
+    display: none;
+  }
+
+  .desktopOnly {
+    display: block;
+    width: 100%;
+  }
+
+  .desktopGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 0.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+  }
+
+  .gridLeftTop {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 2rem;
+  }
+
+  .gridLeftBottom {
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    align-items: flex-start;
+    margin-top: -100px;
+  }
+
+  .phoneImage {
+    width: 100%;
+    height: auto;
+  }
+
+  .gridRight {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    justify-content: center;
+  }
+
+  .desktopTitle {
+    font-family: Aeonik, Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 105%;
+    text-align: left;
+    color: rgba(255, 161, 51, 1);
+    margin: 0;
+  }
+
+  /* Decorative Guide Lines */
+  .guia1,
+  .guia2,
+  .guia3 {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .guia1 {
+    top: 15%;
+    left: 40%;
+    width: 25%;
+    transform: translateX(-50%);
+  }
+
+  .guia2 {
+    top: 50%;
+    left: 28%;
+    width: 25%;
+    transform: translateX(-50%);
+  }
+
+  .guia3 {
+    top: 42%;
+    left: 40%;
+    width: 25%;
+    z-index: 0;
+    transform: translateX(-50%);
+  }
+
+  .gridLeftTop,
+  .gridLeftBottom,
+  .gridRight {
+    position: relative;
+    z-index: 2;
+  }
+}

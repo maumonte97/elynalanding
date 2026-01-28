@@ -1,0 +1,301 @@
+/* Section Container */
+.section {
+    width: 100%;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 1) 44%, rgba(255, 161, 51, 1) 100%);
+    position: relative;
+    min-height: 1000px;
+    overflow: hidden;
+}
+
+/* Animated Background Elements */
+.ellipse37 {
+    position: absolute;
+    top: 590px;
+    left: 0;
+    z-index: 0;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, rgba(255, 161, 51, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.ellipse38 {
+    position: absolute;
+    top: 590px;
+    right: 0;
+    z-index: 0;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, rgba(255, 161, 51, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.ellipse39 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: -60px;
+    margin-left: -60px;
+    z-index: 0;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, rgba(255, 161, 51, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.onda {
+    position: absolute;
+    bottom: 150px;
+    left: 50%;
+    margin-left: -200px;
+    z-index: 0;
+    opacity: 1;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ondaImage {
+    object-fit: contain;
+}
+
+/* Content Container */
+.content {
+    width: 100%;
+    max-width: 900px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Content Wrapper */
+.contentWrap {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+
+/* Image Column */
+.imageCol {
+    order: 2; /* Comes after title in mobile */
+}
+/* Title */
+.title {
+    font-family: Aeonik, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 102%;
+    margin: 0;
+    color: #000000;
+    text-align: center;
+    max-width: 600px;
+}
+
+.titleBold {
+    font-weight: 700;
+    color: rgba(255, 161, 51, 1);
+}
+
+.titleMobile {
+    display: block;
+    order: 1;
+}
+
+.titleDesktop {
+    display: none;
+}
+
+/* Image Column */
+.imageCol {
+    order: 2;
+}
+
+/* Chat Image */
+.chatImage {
+    object-fit: contain;
+}
+
+/* Description */
+.description {
+    font-family: Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 120%;
+    color: #000000;
+    margin: 0;
+    max-width: 500px;
+    padding: 0 2.6rem;
+    order: 3;
+}
+
+.descriptionMobile {
+    display: block;
+}
+
+.descriptionDesktop {
+    display: none;
+}
+
+/* Features List */
+.features {
+    margin: 0;
+    padding-left: 1.2rem;
+    list-style: disc;
+    color: #000000;
+    font-size: 13px;
+    line-height: 120%;
+    order: 4;
+}
+
+.featureItem {
+    margin-bottom: 0.4rem;
+}
+
+.featureItem:last-child {
+    margin-bottom: 0;
+}
+
+/* CTA Button */
+.button {
+    background-color: #FFA133;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 25px;
+    padding: 0.8rem 2rem;
+    font-family: Helvetica, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+    order: 5;
+}
+
+.button:hover {
+    background-color: #FF8C00;
+}
+
+/* Desktop Layout (>= 1024px) */
+@media (min-width: 1024px) {
+    .titleMobile {
+        display: none;
+    }
+
+    .titleDesktop {
+        display: block;
+        order: 1;
+    }
+
+    .descriptionMobile {
+        display: none;
+    }
+
+    .descriptionDesktop {
+        display: block;
+    }
+
+    .section {
+        min-height: 600px;
+        padding: 6rem 2rem;
+    }
+
+    .content {
+        max-width: 1200px;
+    }
+
+    .contentWrap {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+        align-items: center;
+        justify-items: center;
+        width: 100%;
+    }
+
+    .imageCol {
+        order: unset;
+        grid-column: 2;
+        grid-row: 1 / span 5;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .title {
+        grid-column: 1;
+        grid-row: 1;
+        text-align: left;
+        font-size: 36px;
+        line-height: 110%;
+        max-width: 500px;
+        margin-top: 120;
+        margin-bottom: 0;
+        margin-left: 2rem;
+        justify-self: start;
+    }
+
+    .description {
+        grid-column: 1;
+        grid-row: 2;
+        text-align: left;
+        padding-left: 0;
+        padding-right: 2.9rem;
+        max-width: 500px;
+        margin-top: 20;
+        margin-bottom: 20;
+        margin-left: 2rem;
+        justify-self: start;
+    }
+
+    .features {
+        grid-column: 1;
+        grid-row: 3;
+        text-align: left;
+        padding-left: 1.5rem;
+        margin-top: 0;
+        margin-bottom: 30;
+        margin-left: 2rem;
+        justify-self: start;
+    }
+
+    .button {
+        grid-column: 1;
+        grid-row: 4;
+        justify-self: start;
+        margin-top: 0;
+        margin-left: 2rem;
+    }
+
+    .chatImage {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+    }
+
+    /* Adjust floating elements for desktop */
+    .ellipse37 {
+        top: 200px;
+        left: 50px;
+    }
+
+    .ellipse38 {
+        top: 400px;
+        right: 50px;
+    }
+
+    .ellipse39 {
+        display: none;
+    }
+
+    .onda {
+        display: none;
+    }
+}
